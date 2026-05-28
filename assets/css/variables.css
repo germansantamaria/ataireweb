@@ -1,0 +1,88 @@
+/**
+ * @file variables.css
+ * @description Sistema de diseño y variables globales para la web de Ataire Soluciones Inmobiliarias.
+ * Define la paleta de colores premium HSL, la tipografía corporativa y los valores de espaciado adaptativo.
+ *
+ * @author Antigravity
+ * @version 1.0.0
+ */
+
+/* Importación de tipografías desde Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+    /* --- PALETA DE COLORES PREMIUM (HSL) --- */
+    
+    /* Tonos oscuros / Negro de alta gama */
+    --color-dark-900: hsl(222, 47%, 11%);    /* Slate 900 - Fondo oscuro principal */
+    --color-dark-800: hsl(217, 33%, 17%);    /* Slate 800 - Fondos secundarios oscuros */
+    --color-dark-700: hsl(215, 25%, 27%);    /* Slate 700 - Contornos y bordes oscuros */
+    
+    /* Tonos claros / Fondos limpios */
+    --color-light-100: hsl(210, 40%, 98%);   /* Slate 50 - Fondo claro principal */
+    --color-light-200: hsl(210, 40%, 96.1%); /* Slate 100 - Gris de contraste suave */
+    --color-light-300: hsl(214, 32%, 91%);   /* Slate 200 - Bordes e inputs en claro */
+    
+    /* Acento Dorado / Champán (Transmite lujo, calidad y prestigio) */
+    --color-gold-light: hsl(35, 38%, 68%);   /* Champán claro para hovers y detalles */
+    --color-gold: hsl(35, 41%, 58%);         /* Dorado principal - Botones de llamada a la acción */
+    --color-gold-dark: hsl(35, 43%, 48%);    /* Dorado oscuro para textos y contrastes en claro */
+    
+    /* Colores funcionales */
+    --color-success: hsl(142, 71%, 45%);     /* Verde éxito para notificaciones y checkmarks */
+    --color-error: hsl(0, 84%, 60%);         /* Rojo error para validaciones de formulario */
+    
+    /* Tonos de texto */
+    --text-primary-dark: hsl(222, 47%, 11%);  /* Texto sobre fondo claro */
+    --text-secondary-dark: hsl(215, 16%, 47%);/* Texto secundario sobre fondo claro */
+    --text-primary-light: hsl(210, 40%, 98%); /* Texto sobre fondo oscuro */
+    --text-secondary-light: hsl(215, 20%, 65%);/* Texto secundario sobre fondo oscuro */
+
+    /* --- TIPOGRAFÍA Y ESCALAS --- */
+    --font-heading: 'Outfit', sans-serif;
+    --font-body: 'Inter', sans-serif;
+
+    /* Tamaños de texto */
+    --text-xs: 0.75rem;     /* 12px */
+    --text-sm: 0.875rem;    /* 14px */
+    --text-base: 1rem;      /* 16px */
+    --text-md: 1.125rem;    /* 18px */
+    --text-lg: 1.25rem;     /* 20px */
+    --text-xl: 1.5rem;      /* 24px */
+    --text-2xl: 1.875rem;   /* 30px */
+    --text-3xl: 2.25rem;    /* 36px */
+    --text-4xl: 3rem;       /* 48px */
+    --text-5xl: 3.75rem;    /* 60px */
+
+    /* Espaciados modulares */
+    --space-1: 0.25rem;     /* 4px */
+    --space-2: 0.5rem;      /* 8px */
+    --space-3: 0.75rem;     /* 12px */
+    --space-4: 1rem;        /* 16px */
+    --space-6: 1.5rem;      /* 24px */
+    --space-8: 2rem;        /* 32px */
+    --space-12: 3rem;       /* 48px */
+    --space-16: 4rem;       /* 64px */
+    --space-24: 6rem;       /* 96px */
+
+    /* --- COMPONENTES VISUALES --- */
+    --radius-sm: 0.375rem;
+    --radius-md: 0.75rem;
+    --radius-lg: 1rem;
+    --radius-xl: 1.5rem;
+    --radius-full: 9999px;
+
+    /* Sombras elegantes */
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.07), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    
+    /* Transiciones del sitio */
+    --transition-fast: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-normal: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-slow: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    
+    /* Ancho del contenedor */
+    --container-max-width: 1200px;
+}
